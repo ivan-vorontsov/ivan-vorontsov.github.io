@@ -34,7 +34,7 @@ InfoState.prototype.render = function(ctx) {
         {x: this.m_canvas.width / 2, y : .24 * this.m_canvas.height},
         this.m_canvas.width / 12, "toontime");
 
-    this.drawText(ctx, "email: fiat-tactile.0g@icloud.com", 
+    this.drawText(ctx, "email: brain.cloud.net@gmail.com", 
         {x: this.m_canvas.width / 2, y : .7 * this.m_canvas.height},
         this.m_canvas.width / 14, "md");
     this.drawText(ctx, "tel: nincs, ezért boldog vagyok", 
